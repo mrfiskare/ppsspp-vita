@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 220">
+  <title>ppsspp-vita: native handheld port</title>
+  <rect width="960" height="220" rx="20" fill="#0a1b20"/>
+  <g fill="#0f2e35" stroke="#2dd4bf" stroke-width="4"><rect x="44" y="40" width="140" height="140" rx="22"/><rect x="54" y="78" width="120" height="64" rx="20"/><path d="M81 89h66v42H81z M61 110h14m-7-7v14"/><circle cx="160" cy="110" r="4"/></g>
+  <g font-family="system-ui,sans-serif"><text x="222" y="98" font-size="52" font-weight="700" fill="#ecfeff">ppsspp-vita</text><text x="224" y="140" font-size="24" fill="#99f6e4">A native Vita port of PPSSPP.</text><text x="224" y="188" font-size="15" letter-spacing="1.5" fill="#6fb8ae">ARMv7 · VITA GXM · MEDIA ENGINE</text></g>
+</svg>
